@@ -378,3 +378,88 @@ img {
 	height: auto;
 	border-radius: 8px;
 }
+
+.fiche-info-grid {
+	display: flex;
+	gap: 24px;
+	align-items: stretch;
+}
+
+.fiche-info-grid img {
+	flex: 1;
+	width: 0px;
+	height: auto;
+	object-fit: cover;
+}
+
+.defilement-horizontal {
+	width: 100%;
+	overflow-x: auto;
+}
+
+.fiche-horaire table {
+	width: 100%;
+	border-collapse: collapse;
+	min-width: 520px;
+}
+
+.fiche-horaire th,
+.fiche-horaire td {
+	border: 1px solid #333;
+	padding: 10px;
+	text-align: center;
+	background-color: rgba(77, 255, 136, 0.843);
+}
+
+
+@media screen and (max-width: 768px) {
+	.fiche-info-grid {
+		flex-direction: column;
+	}
+
+	.fiche-info-grid img,
+	.coordonnees {
+		width: 100%;
+	}
+}
+
+.coordonnees {
+	flex: 2;
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	justify-content: center;
+}
+
+.coord-ligne {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 20px;
+	border: 1.5px solid #2b1d1d;
+	padding: 6px 12px;
+}
+
+
+.coord-valeur {
+	border: 1.5px solid #2b1d1d;
+	padding: 6px 14px;
+	text-decoration: none;
+	color: #111;
+}
+
+.coord-valeur {
+	transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.coord-valeur:hover {
+	background-color: #4dd882;
+	color: #111;
+}
+
+.fiche-info h2,
+.fiche-horaire h2 {
+	border: 1.5px solid #2b1d1d;
+	padding: 6px 12px;
+	margin-bottom: 14px;
+}
