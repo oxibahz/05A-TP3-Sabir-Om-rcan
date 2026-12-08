@@ -10,7 +10,6 @@
 
 <body>
     <header class="back">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
         <div class="container logo1">
             <a href="index.html"><img src="img/equigest-logo.png" alt=""></a>
             <nav class="emp1">
@@ -22,11 +21,9 @@
             </nav>
         </div>
     </header>
-
     <main>
         <div class="container">
             <h1>Crée un employé</h1>
-
             <div class="grille-deux-colonnes">
                 <form action="https://httpbin.org/post" method="post" id="frm-compte">
                     <label for="txt-prenom">Votre prénom :</label>
@@ -37,16 +34,15 @@
                     <input type="text" id="txt-adr" name="txt-adr">
                     <label for="poste">poste de travail</label>
                     <select name="poste" id="poste">
-                        <option value="" selected></option>
+                        <option value="" selected>-- Choisir un poste --</option>
                         <option value="pomme">photographe</option>
                         <option value="poire">Model</option>
                         <option value="ananas">Monteur</option>
                         <option value="pomme">Ambassadeur</option>
                         <option value="poire">Secrétaire</option>
                         <option value="ananas">Stylistes</option>
-                        <input type="submit" value="Crée mon compte">
                     </select>
-
+                    <input type="submit" value="Crée mon compte">
                     <p>Type d'horaire :</p>
                     <div>
                         <input type="radio" id="temps-plein" name="horaire" value="temps-plein" checked>
@@ -60,23 +56,17 @@
                         <input type="radio" id="contractuel" name="horaire" value="contractuel">
                         <label for="contractuel">Contractuel</label>
                     </div>
-
                 </form>
                 <div class="carte-google">
                     <iframe
-                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2731.538011384694!2d-71.26437692366109!3d46.793707043757635!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cb896edbc83b3b7%3A0x4658aa3dfb1408af!2s1600%20Bd%20de%20l'Entente%2C%20Qu%C3%A9bec%2C%20QC%20G1S%204K2!5e0!3m2!1sfr!2sca!4v1796696767163!5m2!1sfr!2sca"
-                        width="100%" height="100%" style="border:0; min-height: 350px;" allowfullscreen=""
-                        loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2731.585098138668!2d-71.2672103236609!3d46.79277934382064!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cb896ec160e138b%3A0x49457c1ca2c4a492!2sC%C3%A9gep%20Garneau!5e0!3m2!1sfr!2sca!4v1796697705741!5m2!1sfr!2sca"
+                        width="600" height="450" style="border:0; min-height: 350px; width: 100%; height: 100%;"
+                        allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
                 </div>
             </div>
         </div>
-        </div>
-        </form>
-
     </main>
-
-
-    <footer class="back3" container>
+    <footer class="back3">
         <div class="container logo1">
             <div class="ft1">
                 <p>EquiGest :</p>
@@ -84,8 +74,8 @@
             </div>
             <a href="tel:4185550199">Téléphone : 418-555-0199</a>
         </div>
-
-        <p class="signature">Site réalisé par Omércan Sabir | Dans le cadre du cours Interfaces Web | Cégep Garneau
-        </p>
-
+        <p class="signature">Site réalisé par Omércan Sabir | Dans le cadre du cours Interfaces Web | Cégep Garneau </p>
     </footer>
+</body>
+
+</html>

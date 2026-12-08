@@ -6,43 +6,6 @@ body {
 	background-color: rgb(162, 125, 125);
 }
 
-/* Typographies / Couleurs (exemples : titres, paragraphes, liens, etc.)
-========================================================================== /
-
-body {
-    background-color: rgb(222, 225, 223);
-
-}
-
-/ Mise en page (positionnement)
-========================================================================== /
-
-.container {
-    width: 90%;
-    max-width: 1200px;
-    margin: 0 auto;
-}
-
-
-/ Header / Navigations / Footer 
-========================================================================== /
-
-
-
-/ Composantes générales (exemples : section, cartes, tableaux, etc.)
-========================================================================== /
-
-
-
-/ Formulaires
-========================================================================== /
-
-
-
-/ Règles spécifiques aux pages
-========================================================================== /
-/ À utiliser seulement si nécessaire. Les règles de styles devraient être 
-toujours le plus général / réutilisable possible*/
 .logo1 {
 	display: flex;
 	justify-content: space-between;
@@ -56,18 +19,18 @@ toujours le plus général / réutilisable possible*/
 }
 
 .back {
-	background-color: rgb(77, 255, 136, 0.843);
+	background-color: rgba(77, 255, 136, 0.843);
 	margin: 10px;
 }
 
 .back2 {
-	background-color: rgb(77, 255, 136, 0.843);
+	background-color: rgba(77, 255, 136, 0.843);
 	margin: 10px;
 	text-align: center;
 }
 
 .back3 {
-	background-color: rgb(77, 255, 136, 0.843);
+	background-color: rgba(77, 255, 136, 0.843);
 	margin: 40px auto 10px auto;
 
 }
@@ -87,7 +50,7 @@ toujours le plus général / réutilisable possible*/
 }
 
 h1 {
-	padding: 10px
+	padding: 10px;
 }
 
 .container {
@@ -96,7 +59,7 @@ h1 {
 	margin: 0 auto;
 }
 
-.grille-deux-colonnes{
+.grille-deux-colonnes {
 	display: grid;
 	grid-template-columns: 1fr 1fr;
 	gap: 30px;
@@ -178,7 +141,7 @@ textarea {
 }
 
 input {
-	padding: 5px 10 px;
+	padding: 5px 10px;
 }
 
 .label1 input[type="text"],
@@ -217,7 +180,6 @@ img {
 
 .ft1 {
 	display: flex;
-	gap: 40px;
 	list-style: none;
 	align-items: center;
 	gap: 8px;
@@ -396,7 +358,7 @@ img {
 
 .fiche-info-grid img {
 	flex: 1;
-	width: 0px;
+	width: 0;
 	height: auto;
 	object-fit: cover;
 }
@@ -455,9 +417,6 @@ img {
 	padding: 6px 14px;
 	text-decoration: none;
 	color: #111;
-}
-
-.coord-valeur {
 	transition: background-color 0.2s ease, color 0.2s ease;
 }
 
