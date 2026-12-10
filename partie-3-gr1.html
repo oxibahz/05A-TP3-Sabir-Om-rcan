@@ -79,17 +79,43 @@
             </div>
         </div>
 
-        <div>
+        <h2 class="container section">Section 2 </h2>
 
+        <div class="container">
 
+            <section class="fiche-horaire2 okok">
 
+                <div class="defilement-horizontal">
+                    <table>
+                        <thead>
+                            <tr>
 
+                                <th>Entête 1</th>
+                                <th>Entête 2</th>
+                                <th>Entête 3</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>2</td>
+                                <td rowspan="2">3</td>
+                            </tr>
+                            <tr>
+                                <td colspan="2">4</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
 
-
-
-
-
-
+                <div class="titre2 container">
+                    <form action="https://httpbin.org/post" method="post" class="form-recherche2">
+                        <label for="txt-Motclé">Résultat</label>
+                        <input type="number" name="nbr-billets" min="0" max="100">
+                        <input type="submit" value="Envoyer">
+                    </form>
+                </div>
+            </section>
         </div>
 
 

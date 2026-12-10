@@ -43,6 +43,20 @@ body {
 	align-items: center;
 }
 
+.titre2 {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	width: auto;
+}
+
+.form-recherche2 {
+	display: flex;
+	align-items: flex-start;
+	flex-direction: column;
+	width: auto;
+}
+
 .form-recherche {
 	display: flex;
 	align-items: center;
@@ -112,8 +126,10 @@ h1 {
 }
 
 .section {
-	padding-top: 30px;
+	background-color: rgba(77, 255, 136, 0.843);
+	margin: 40px auto 10px auto;
 }
+
 
 .idk {
 	display: flex;
@@ -228,6 +244,15 @@ img {
 
 	.grid-5-col {
 		grid-template-columns: 1fr 1fr 1fr;
+	}
+}
+
+@media screen and (max-width: 1024px) {
+
+	.fiche-horaire2{
+		display: flex;
+		align-items: center;
+		flex-wrap: wrap;
 	}
 }
 
@@ -460,4 +485,31 @@ img {
 	border: 1.5px solid #2b1d1d;
 	padding: 6px 12px;
 	margin-bottom: 14px;
+}
+
+
+.fiche-horaire2 table {
+	width: 66%;
+	border-collapse: collapse;
+	min-width: 520px;
+}
+
+.fiche-horaire2 th,
+.fiche-horaire2 td {
+	border: 1px solid #333;
+	padding: 10px;
+	text-align: center;
+	background-color: rgba(77, 255, 136, 0.843);
+}
+
+
+.fiche-horaire2 {
+	display: flex;
+	align-items: center;
+}
+
+.okok table {
+	width: 2/3;
+	border-collapse: collapse;
+	min-width: 520px;
 }
