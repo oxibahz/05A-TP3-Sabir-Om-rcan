@@ -249,7 +249,7 @@ img {
 
 @media screen and (max-width: 1024px) {
 
-	.fiche-horaire2{
+	.fiche-horaire2 {
 		display: flex;
 		align-items: center;
 		flex-wrap: wrap;
@@ -512,4 +512,21 @@ img {
 	width: 2/3;
 	border-collapse: collapse;
 	min-width: 520px;
+}
+
+.sect3 p {
+	border: 1.5px solid #2b1d1d;
+	padding: 6px 14px;
+	text-decoration: none;
+	color: #111;
+}
+
+.sect3{
+	display: flex;
+	border: ;
+	justify-content: space-around;
+}
+
+.item-large{
+	flex-grow: 1;
 }
